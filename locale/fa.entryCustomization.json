@@ -1,0 +1,7 @@
+{
+  "install": "مرور افزونه‌های دیگر",
+  "create": "افزونه‌تان را بسازید",
+  "createPrompt.sidebar": "یک افزونهٔ DSH با ورودی نوار کنار چپ بسازید.",
+  "createPrompt.conversation": "یک افزونهٔ نمایش گفتگو برای DSH بسازید.",
+  "createPrompt.rightbar": "یک افزونهٔ DSH با ورودی نوار کنار راست بسازید."
+}

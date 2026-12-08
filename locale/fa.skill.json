@@ -1,0 +1,10 @@
+{
+  "row.title": "مهارت",
+  "row.running": "در حال بارگذاری مهارت",
+  "row.preparing": "آماده‌سازی برای بارگذاری مهارت",
+  "row.failed": "بارگذاری مهارت ناموفق بود",
+  "row.stopped": "بارگذاری مهارت متوقف شد",
+  "row.instructions": "دستورالعمل‌ها",
+  "row.inspect": "بررسی",
+  "menu.userOnly": "فقط کاربر"
+}

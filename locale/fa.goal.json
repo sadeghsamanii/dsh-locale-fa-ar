@@ -1,0 +1,14 @@
+{
+  "phase.active": "هدف در جریان",
+  "phase.active.disarmed": "هدف غیرفعال",
+  "phase.paused": "هدف متوقف‌شده",
+  "phase.blocked": "هدف مسدود",
+  "objective.aria": "مقصود هدف",
+  "commandInput.aria": "ورودی دستور",
+  "action.save": "ذخیرهٔ هدف",
+  "action.cancel": "لغو ویرایش",
+  "action.pause": "توقف هدف",
+  "action.resume": "ادامهٔ هدف",
+  "action.edit": "ویرایش هدف",
+  "action.clear": "پاک کردن هدف"
+}

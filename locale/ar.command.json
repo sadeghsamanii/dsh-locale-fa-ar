@@ -1,0 +1,23 @@
+{
+  "section.add": "إضافة",
+  "section.commands": "الأوامر",
+  "label.goal": "الهدف",
+  "label.plan": "الخطة",
+  "label.feedback": "الملاحظات",
+  "label.compact": "ضغط",
+  "label.permission": "الصلاحيات",
+  "label.export": "تصدير",
+  "description.goal": "تعيين هدف لمهمة طويلة الأمد أو عرضه",
+  "description.plan": "الدخول إلى وضع الخطة أو الخروج منه",
+  "description.feedback": "تسجيل ملاحظات حول هذه الجلسة",
+  "description.compact": "ضغط سجل المحادثة الأقدم",
+  "description.permission": "تبديل الإعداد المسبق للصلاحيات (وضع العزل + سياسة الموافقة)",
+  "description.export": "تنزيل سجل هذه الجلسة كأرشيف ZIP",
+  "search.aria": "تصفية الخيارات",
+  "status.loading": "جارٍ تحميل الخيارات…",
+  "status.applying": "جارٍ التطبيق…",
+  "status.empty": "لا توجد خيارات",
+  "overlay.aria": "خيارات /{command}",
+  "listbox.aria": "نتائج /{command}",
+  "notice.attachmentsUnsupported": "لا يقبل /{command} المرفقات؛ أزلها أولاً"
+}

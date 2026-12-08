@@ -1,0 +1,18 @@
+{
+  "chip.label": "برنامه",
+  "preview.title": "برنامه",
+  "preview.document": "برنامه · Markdown",
+  "preview.action": "باز کردن",
+  "preview.open": "باز کردن پلن در نوار کناری",
+  "preview.full": "مشاهدهٔ طرح کامل",
+  "preview.openNamed": "باز کردن پلن: {title}",
+  "preview.loading": "در حال بارگذاری پلن…",
+  "preview.failed": "برنامه بارگذاری نشد",
+  "preview.invalidAddress": "آدرس پلن نامعتبر است",
+  "preview.notFound": "این طرح پیدا نشد",
+  "preview.unavailable": "پیش‌نمایش برنامه در دسترس نیست",
+  "preview.expired": "پیش‌نمایش موقت این طرح منقضی شده. آن را از کارت بازبینی در انتظار دوباره باز کنید.",
+  "chip.on.aria": "حالت برنامه فعال، برای خاموش کردن فشار دهید",
+  "chip.on.title": "حالت برنامه فعال — برای خاموش کردن کلیک کنید (/plan off)",
+  "chip.exitFailed": "خروج از حالت برنامه ناموفق بود"
+}

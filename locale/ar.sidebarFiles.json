@@ -1,0 +1,23 @@
+{
+  "shortcut.noSession": "اختر جلسة أولًا",
+  "type.label": "الملفات",
+  "guide.title": "ملفات مساحة العمل",
+  "guide.description": "تصفّح ملفات مساحة عمل هذه الجلسة",
+  "loading": "جارٍ القراءة…",
+  "empty": "مجلد فارغ",
+  "truncated": "عدد العناصر كبير جدًا؛ يُعرض بعضها فقط.",
+  "noWorkspace": "لا تحتوي هذه الجلسة على مجلد مساحة عمل.",
+  "reload": "إعادة التحميل",
+  "autoRefresh": "تحديث تلقائي",
+  "autoRefresh.enable": "تفعيل التحديث التلقائي",
+  "autoRefresh.disable": "تعطيل التحديث التلقائي",
+  "entry.other": "ليس ملفًا ولا مجلدًا، لذا لا يمكن فتحه.",
+  "entry.noViewer": "لا يوجد عارض يمكنه فتح هذا الملف.",
+  "navigator.show": "إظهار شجرة الملفات",
+  "navigator.hide": "إخفاء شجرة الملفات",
+  "navigator.resize": "تغيير حجم شجرة الملفات",
+  "error.notFound": "هذا المجلد لم يعد موجودًا. ربما نُقل أو حُذف.",
+  "error.outsideWorkspace": "هذا المجلد خارج مساحة العمل، لذا لن يقرأه الشريط الجانبي.",
+  "error.notDirectory": "هذا ليس مجلدًا.",
+  "error.unavailable": "فشلت القراءة: {message}"
+}
