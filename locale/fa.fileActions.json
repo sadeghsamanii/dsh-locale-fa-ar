@@ -1,0 +1,14 @@
+{
+  "menu.finder": "نمایش در Finder",
+  "menu.reveal": "نمایش در پوشه",
+  "menu.saveAs": "ذخیره به‌عنوان…",
+  "menu.copied": "کپی شد",
+  "menu.copyImage": "کپی تصویر",
+  "menu.download": "دانلود",
+  "menu.saveFailed": "ذخیره نشد. مبدأ و مقصد را بررسی و دوباره تلاش کنید.",
+  "menu.copyFailed": "کپی نشد. از در دسترس بودن محتوا مطمئن شوید و دوباره تلاش کنید.",
+  "menu.saved": "ذخیره شد",
+  "menu.downloadStarted": "دانلود آغاز شد",
+  "menu.downloaded": "دانلود کامل شد",
+  "path.revealError": "نمایش محل فایل ممکن نشد. دوباره تلاش کنید."
+}

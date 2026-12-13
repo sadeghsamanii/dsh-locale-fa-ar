@@ -1,0 +1,20 @@
+{
+  "run.title": "{name}",
+  "run.members.one": "{count} عضو",
+  "run.members.other": "{count} عضو",
+  "run.empty": "هیچ عضوی شروع نشد",
+  "phase.unassigned": "بدون فاز",
+  "phase.empty": "نام مرحله خالی است",
+  "statusCount.running": "در حال اجرا {count}",
+  "statusCount.completed": "{count} مورد تکمیل شد",
+  "statusCount.failed": "{count} ناموفق",
+  "statusCount.cancelled": "{count} مورد لغو شد",
+  "statusCount.interrupted": "{count} مورد متوقف شد",
+  "member.empty": "نام عضو خالی است",
+  "member.open": "باز کردن {name}",
+  "status.running": "در حال اجرا",
+  "status.completed": "تکمیل شد",
+  "status.failed": "ناموفق",
+  "status.cancelled": "لغو شد",
+  "status.interrupted": "متوقف شد"
+}

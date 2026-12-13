@@ -1,0 +1,22 @@
+{
+  "action.like": "پاسخ خوب",
+  "action.likeActive": "حذف امتیاز",
+  "action.dislike": "پاسخ نامعتبر",
+  "action.dislikeActive": "حذف امتیاز",
+  "dialog.title": "ارسال بازخورد",
+  "dialog.categories": "دستهٔ بازخورد",
+  "dialog.detail": "جزئیات بازخورد",
+  "dialog.hint": "برای بهبود ما جزئیات اضافه کنید. ارسال شما شامل گزارش گفتگوی فعلی خواهد بود.",
+  "category.task-result": "نتیجه وظیفه",
+  "category.instruction-following": "درک و پیروی از دستورها",
+  "category.product-interaction": "قابلیت‌ها و تعامل محصول",
+  "category.service-stability": "پایداری و سرعت",
+  "category.resource-cost": "مصرف منابع و هزینه",
+  "category.security-privacy-permission": "امنیت، حریم خصوصی و مجوزها",
+  "category.other": "سایر",
+  "toast.recorded": "از بازخورد شما سپاسگزاریم",
+  "error.conflict": "این بازخورد جای دیگری تغییر کرد؛ آخرین وضعیت نمایش داده می‌شود",
+  "error.load": "بازخورد بارگذاری نشد",
+  "error.generic": "بازخورد ذخیره نشد",
+  "error.noteTooLarge": "توضیح بسیار بلند است؛ کوتاه‌ترش کنید و دوباره ارسال کنید"
+}

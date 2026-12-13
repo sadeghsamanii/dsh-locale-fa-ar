@@ -1,0 +1,16 @@
+{
+  "header.more": "اقدامات بیشتر",
+  "menu.copyMarkdown": "کپی نشست به‌صورت Markdown",
+  "menu.download": "دانلود گزارش نشست",
+  "menu.feedback": "بازخورد",
+  "toast.copied": "گفتگو به‌صورت Markdown کپی شد.",
+  "toast.preparationFailed": "نشست برای کپی خوانده نشد. دوباره تلاش کنید.",
+  "toast.clipboardFailed": "نوشتن در کلیپ‌بورد ممکن نشد. دسترسی کلیپ‌بورد را بررسی و دوباره تلاش کنید.",
+  "dialog.preparingTitle": "در حال خروجی گرفتن از نشست",
+  "dialog.successTitle": "دانلود گفتگو آغاز شد",
+  "dialog.successDescription": "مرورگر در حال دانلود ZIP نشست است.",
+  "dialog.errorTitle": "برون‌بری گفتگو ناموفق بود",
+  "dialog.close": "بستن",
+  "dialog.commandFailed": "خروجی گرفتن از نشست آغاز نشد.",
+  "dialog.preparingDescription": "در حال آماده‌سازی یک ZIP شامل این نشست، زیرنشست‌ها و پیوست‌ها…"
+}

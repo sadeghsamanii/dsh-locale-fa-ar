@@ -1,0 +1,25 @@
+{
+  "name": "dsh-locale-fa-ar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adds Persian (فارسی) and Arabic (العربية) to DeepSeek Harness: full UI translations, right-to-left layout and the Vazirmatn font.",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "exports": {
+    ".": { "default": "./lib/index.js" },
+    "./client": { "default": "./lib/client.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "src", "locale", "fonts", "build.mjs", "locale-rtl.css", "README.md", "README.fa.md"],
+  "engines": { "dsh": ">=0.2.0 <0.3.0", "node": ">=18" },
+  "license": "MIT",
+  "keywords": ["dsh", "deepseek-harness", "locale", "i18n", "persian", "farsi", "arabic", "rtl", "vazirmatn"],
+  "repository": { "type": "git", "url": "https://github.com/<your-account>/dsh-locale-fa-ar.git" },
+  "author": "dsh-plugins contributors"
+}

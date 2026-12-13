@@ -1,0 +1,185 @@
+/* locale-fa-ar RTL, Persian Typography, and Brand Visual Layer
+ * Purely visual overrides — zero impact on application logic, RPC, or network transport.
+ */
+
+:root {
+  --locale-fa-ar-font-sans: 'Vazirmatn', 'Vazir', 'IRANSans', 'IRANSansX', 'Segoe UI', Tahoma, system-ui, -apple-system, sans-serif;
+  --locale-fa-ar-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+
+html,
+body {
+  direction: rtl !important;
+  font-family: var(--locale-fa-ar-font-sans) !important;
+  text-align: start;
+}
+
+/* 🔴 #root عمداً در فهرست بالا نیست.
+   DSH موقعیت منوها و پاپ‌اورها را با getBoundingClientRect روی مختصات
+   LTR حساب می‌کند. اگر روی ریشه هم direction:rtl بگذاریم، آن محاسبات
+   دوبار آینه می‌شوند و منو در سمت مخالف دکمه باز می‌شود.
+   جهت متن از body ارث می‌رسد، پس فارسی درست می‌ماند. */
+#root {
+  font-family: var(--locale-fa-ar-font-sans);
+}
+
+/* پاپ‌اورها و منوها: متن راست‌چین، ولی مختصات دست‌نخورده */
+[role='menu'],
+[role='listbox'],
+[role='dialog'],
+[role='tooltip'],
+[data-radix-popper-content-wrapper],
+[data-floating-ui-portal] {
+  direction: rtl;
+  text-align: start;
+}
+
+body,
+button,
+input,
+select,
+textarea,
+[role='dialog'],
+[role='menu'],
+[role='menuitem'],
+[role='tooltip'],
+[role='tab'],
+[role='listbox'],
+[role='option'] {
+  font-family: var(--locale-fa-ar-font-sans);
+}
+
+/* Preserve LTR isolation for code, diffs, math, terminals, URLs, and technical inputs */
+pre,
+code,
+kbd,
+samp,
+.shiki,
+.katex,
+.katex-display,
+.xterm,
+.xterm-screen,
+.xterm-viewport,
+[data-terminal],
+[data-code-block],
+input[type='url'],
+input[type='email'] {
+  direction: ltr !important;
+  unicode-bidi: isolate;
+  font-family: var(--locale-fa-ar-font-mono) !important;
+}
+
+/* Keep inline code readable inside RTL Persian sentences */
+:not(pre) > code {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+/* Auto-detect paragraph direction inside chat messages and composer input */
+[data-composer-input],
+textarea,
+input[type='text'],
+input[type='search'] {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+/* React-safe SVG brand logo replacement: keeps SVG node in DOM while displaying locale-fa-ar logo */
+svg.locale-fa-ar-replaced-logo {
+  background-image: var(--locale-fa-ar-logo-url, url('/locale-fa-ar-logo.png')) !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  border-radius: 22% !important;
+  overflow: hidden !important;
+}
+
+svg.locale-fa-ar-replaced-logo > * {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* Hide DeepSeek home whale canvas without removing it from React's tree */
+canvas[data-home-whale] {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+
+
+/* Flip directional chevron/arrow icons only when explicitly marked */
+[dir='rtl'] .locale-fa-ar-rtl-flip {
+  transform: scaleX(-1);
+}
+
+/* ── وردمارک locale-fa-ar ────────────────────────────────────────────────────────
+   وردمارک اصلی ۱۵۶×۲۴ است. overlay آن را با این span جایگزین می‌کند چون
+   کشیدن نشان مربعی روی یک قاب پهن زشت می‌شود. */
+svg.locale-fa-ar-replaced-wordmark {
+  display: none !important;
+}
+
+.locale-fa-ar-wordmark-text {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--locale-fa-ar-font-sans);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: currentColor;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* ── آیکون‌های locale-fa-ar ──────────────────────────────────────────────────────
+   سه نوع: سفید برای تم تیره، مشکی برای تم روشن، رنگی برای هر دو. */
+:root {
+  --locale-fa-ar-icon: url('/locale-fa-ar-icon.svg');
+  --locale-fa-ar-icon-light: url('/locale-fa-ar-icon-black.svg');
+  --locale-fa-ar-icon-dark: url('/locale-fa-ar-icon-white.svg');
+}
+
+svg.locale-fa-ar-replaced-logo {
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-image: var(--locale-fa-ar-icon) !important;
+  border-radius: 18% !important;
+  overflow: hidden !important;
+}
+
+html[data-theme='light'] svg.locale-fa-ar-replaced-logo {
+  background-image: var(--locale-fa-ar-icon-light) !important;
+}
+
+html[data-theme='dark'] svg.locale-fa-ar-replaced-logo {
+  background-image: var(--locale-fa-ar-icon-dark) !important;
+}
+
+svg.locale-fa-ar-replaced-logo > * {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* نهنگ صفحهٔ خانه — پنهان، چون React اگر حذفش کنیم دوباره می‌سازد */
+canvas[data-home-whale] {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* ── ضد FOUC ───────────────────────────────────────────────────────────────
+   تا پایان اولین پاس ترجمه، رابط پنهان می‌ماند تا کاربر انگلیسی نبیند.
+   صفحهٔ لودینگ خود DSH (با نشان locale-fa-ar) در این فاصله دیده می‌شود، چون
+   آن جدا از #root رندر می‌شود. */
+html.locale-fa-ar-pending #root {
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
+#root {
+  transition: opacity 0.12s ease-out;
+}

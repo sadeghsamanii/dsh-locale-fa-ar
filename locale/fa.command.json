@@ -1,0 +1,23 @@
+{
+  "section.add": "افزودن",
+  "section.commands": "دستورها",
+  "label.goal": "هدف",
+  "label.plan": "برنامه",
+  "label.feedback": "بازخورد",
+  "label.compact": "فشرده‌سازی",
+  "label.permission": "مجوز",
+  "label.export": "خروجی",
+  "description.goal": "تعیین یا مشاهدهٔ هدف یک کار طولانی",
+  "description.plan": "ورود یا خروج از حالت برنامه",
+  "description.feedback": "ثبت بازخورد دربارهٔ این گفتگو",
+  "description.compact": "فشرده‌سازی تاریخچهٔ قدیمی‌تر گفتگو",
+  "description.permission": "تغییر پیش‌تنظیم دسترسی (حالت سندباکس + سیاست تأیید)",
+  "description.export": "این گزارش نشست را به‌صورت آرشیو ZIP دانلود کنید",
+  "search.aria": "گزینه‌های فیلتر",
+  "status.loading": "در حال بارگذاری گزینه‌ها…",
+  "status.applying": "در حال اعمال…",
+  "status.empty": "گزینه‌ای نیست",
+  "overlay.aria": "گزینه‌های /{command}",
+  "listbox.aria": "تطابق‌های /{command}",
+  "notice.attachmentsUnsupported": "/{command} پیوست نمی‌پذیرد؛ ابتدا پیوست‌ها را حذف کنید"
+}

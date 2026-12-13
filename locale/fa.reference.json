@@ -1,0 +1,17 @@
+{
+  "section.files": "فایل‌ها و پوشه‌ها",
+  "section.subagents": "زیرعامل‌ها",
+  "section.sessions": "گفتگوها",
+  "candidate.noCwd": "(بدون پوشه کاری)",
+  "crumb.root": "فضای کاری",
+  "fileOpen.title": "فایل باز نشد",
+  "fileOpen.failed": "«{path}» باز نشد. دوباره تلاش کنید یا این پیام را ببندید.",
+  "fileOpen.close": "بستن",
+  "fileOpen.retry": "تلاش دوباره",
+  "time.now": "اکنون",
+  "time.minutes": "{n} دقیقه",
+  "time.hours": "{n} ساعت",
+  "time.days": "{n} روز",
+  "time.months": "{n} ماه",
+  "time.years": "{n} سال"
+}
